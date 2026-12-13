@@ -8,7 +8,7 @@ We need better, powerful tools to build these amazing worlds, whilst respecting 
 I'm not sure when this will be worked on, whether at all, but I truly think fast, snappy & dynamic level painting has a long way to go. 
 
 Go for it. 
-Push the boundaries. 
+Push the boundaries. (and don't use AI, there is far more achievement and learning done with your own mind)
 
 # World Builder
 Unity creation tool, speeding up scene creation, workflows and empowering level designers.
