@@ -5,6 +5,11 @@ There is a serious lack of innovation in level design tooling, and many engines 
 
 We need better, powerful tools to build these amazing worlds, whilst respecting game and level designers far more.
 
+I'm not sure when this will be worked on, whether at all, but I truly think fast, snappy & dynamic level painting has a long way to go. 
+
+Go for it. 
+Push the boundaries. 
+
 # World Builder
 Unity creation tool, speeding up scene creation, workflows and empowering level designers.
 
